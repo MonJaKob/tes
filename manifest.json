@@ -1,0 +1,28 @@
+{
+  "name": "gofile-downloader",
+  "author": "custom",
+  "title": "Gofile Downloader",
+  "version": "1.2.1",
+  "homepage": "https://gofile.io",
+  "description": "Resolve Gofile.io links with UTF-8 password and subfolder traversal",
+  "settings": [
+    {
+      "name": "password",
+      "title": "Link Password (optional)",
+      "description": "Password for password-protected Gofile links (UTF-8 supported)",
+      "type": "string",
+      "default": ""
+    }
+  ],
+  "scripts": [
+    {
+      "event": "onResolve",
+      "match": {
+        "urls": [
+          "*://gofile.io/d/*"
+        ]
+      },
+      "entry": "index.js"
+    }
+  ]
+}
